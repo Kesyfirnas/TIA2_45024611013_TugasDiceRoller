@@ -1,4 +1,5 @@
-Laporan Tugas 5 - Pengujian Perangkat Lunak Android
+Laporan Tugas 2 - 
+Pengujian Perangkat Lunak Android Dice Roller
 Mata Kuliah: Pengembangan Aplikasi Mobile
 Nama: Kesyfi Anand
 NIM: 452024611013
